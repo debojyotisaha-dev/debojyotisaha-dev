@@ -1,84 +1,98 @@
 # Hi, I'm Debojyoti Saha 👋
 
-### Software Engineer | Cloud & Data Engineering | Generative AI
+## Enterprise AI Engineer | Cloud Engineer | Software Engineer
 
-Associate Software Engineer at Accenture with experience in Cloud Engineering, Data Engineering, DevOps Automation, Serverless Architectures, and Generative AI solutions within the Banking & Financial Services domain.
+Associate Software Engineer at Accenture with experience in Enterprise AI Engineering, Cloud Engineering, Software Development, DevOps, and Generative AI within the Banking & Financial Services domain.
+
+I enjoy building AI-powered engineering solutions that automate software development workflows, cloud modernization, database migration, and developer productivity using Java, Python, AWS, and modern DevOps practices.
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
 - 💼 Associate Software Engineer at Accenture
-- ☁️ Working with AWS Lambda, AWS Glue, Amazon S3, and Amazon ECS
-- 🤖 Building AI-powered engineering productivity solutions and AI Agents
-- 🔄 Experience in application modernization, database migrations, and cloud-native development
-- 🧪 Experience in automation testing, Cucumber, CI/CD, and DevOps workflows
-- 📈 Passionate about Cloud Engineering, Data Engineering, Platform Engineering, and Generative AI
+- 🤖 Building production AI-powered engineering solutions and enterprise AI agents
+- ☁️ Experience with AWS Lambda, AWS Glue, Amazon ECS, Amazon S3, and cloud-native architectures
+- ⚙️ Working across Software Engineering, Cloud Engineering, DevOps, and Platform Engineering
+- 🧠 Designing AI-assisted engineering automation for software delivery and developer productivity
+- 🔄 Experienced in application modernization, database migration, CI/CD automation, and serverless development
+- 📈 Passionate about Enterprise AI Engineering, Cloud Platforms, and scalable software systems
 
 ---
 
-## 💻 Tech Stack
+# 💻 Tech Stack
 
-### Languages
+## Languages
+
 - Java
 - Python
+- SQL
 
-### Cloud & DevOps
+## Cloud
+
 - AWS Lambda
 - AWS Glue
 - Amazon ECS
 - Amazon S3
+- Serverless Computing
+
+## DevOps
+
 - Jenkins
 - Spinnaker
-- Bitbucket
 - Git
+- Bitbucket
 - CI/CD
+- DevOps Automation
 
-### Data Engineering
+## Data Engineering
+
 - ETL Pipelines
 - Data Processing
 - PostgreSQL
 - Databricks
 
-### AI & Automation
+## AI & Automation
+
 - Generative AI
-- AI Agents
+- Agentic AI
+- Enterprise AI Agents
+- Multi-Agent Systems
 - Prompt Engineering
+- AI Workflow Automation
+- Browser Automation (Playwright)
 - GitHub Copilot
 
 ---
 
-## 🏆 Professional Highlights
+# 🏆 Professional Highlights
 
-- Supported **15+ AWS Lambda Functions**
-- Supported **5 AWS Glue Jobs**
-- Developed AWS Lambda functions from scratch
-- Designed a custom AI-powered migration agent
-- Reduced migration effort from **~2 days to ~1 hour**
-- Enabled migration support across **20+ technology combinations**
-- Worked on modernization initiatives across **20+ repositories**
-- Performed Photon and Python runtime upgrades
-- Increased code coverage beyond **80%**
-- Executed Cucumber-based testing across **10+ repositories**
-- Contributing to Agent Nova (R&D initiative)
+- 🚀 Designed and developed AI-powered engineering solutions for enterprise software modernization and developer productivity.
+- 🤖 Designed and developed an **AI Database Code Operations & Migration Agent**, reducing migration effort from approximately **2 days to nearly 1 hour** while supporting **20+ technology combinations**.
+- 🔧 Developed an **AI Repository Quality Resolution Agent** to automate repository analysis, issue remediation, feature branch creation, and build validation workflows.
+- 🌐 Built an **AI Access Request Automation Agent** using Playwright to streamline standardized onboarding and access request workflows.
+- ⚡ Designed and developed the **Multiagent Orchestration System**, a production AI engineering solution within a **16-agent enterprise orchestration system**, enabling intelligent software engineering automation and engineering workflow monitoring.
+- ☁️ Developed and supported **15+ AWS Lambda functions** and **5 AWS Glue jobs** across enterprise applications.
+- 🔄 Led cloud modernization initiatives across **20+ repositories**, including Photon and Python runtime upgrades.
+- ✅ Increased code coverage beyond **80%** through Unit, Component, Acceptance, End-to-End, and Cucumber testing across **20+ repositories**.
 
 ---
 
-## 🥇 Awards & Recognition
+# 🥇 Awards & Recognition
 
-### Team Excellence Award (Jan 2026)
+## 🏅 Team Excellence Award (January 2026)
 
-Recognized for contributions to a high-performance event-driven data processing solution leveraging Generative AI, automation tooling, and serverless architectures.
+Recognized for contributions to the design and delivery of a high-performance event-driven data processing solution leveraging Generative AI, automation tooling, and cloud-native technologies.
 
-### Accenture Learning Recognition
+## 🌟 Accenture Learning Recognition
 
-Recognized for continuous learning and achievement of advanced cloud certifications.
+Recognized for continuous learning and successful completion of advanced cloud certifications.
 
 ---
 
-## 📜 Certifications
+# 📜 Certifications
 
-### Google Cloud
+## Google Cloud
 
 - Professional Cloud DevOps Engineer
 - Professional Cloud Database Engineer
@@ -87,45 +101,58 @@ Recognized for continuous learning and achievement of advanced cloud certificati
 - Generative AI Leader
 - Cloud Digital Leader
 
-### Databricks
+## Databricks
 
 - Generative AI Engineer Associate
 - Data Engineer Associate
 
-### AWS
+## AWS
 
 - AWS Certified AI Practitioner
 
 ---
 
-## 🌱 Currently Learning
+# 🌱 Currently Learning
 
 - Kubernetes
 - Advanced System Design
-- Agentic AI Workflows
-- Cloud Architecture Patterns
+- Multi-Agent AI Systems
+- AI Engineering Patterns
+- Cloud Architecture
 - Platform Engineering
 
 ---
 
-## 🎯 Areas of Interest
+# 🎯 Areas of Interest
 
+- Enterprise AI Engineering
 - Cloud Engineering
-- Data Engineering
 - Platform Engineering
-- Generative AI
-- Agentic AI Systems
+- Software Engineering
+- DevOps Engineering
+- Agentic AI
+- Multi-Agent Systems
+- Cloud-Native Applications
 - Scalable Enterprise Software Development
 
 ---
 
-## 📫 Connect With Me
+# 📫 Connect With Me
 
-📧 Email: Debojyotisaha26@gmail.com
+📧 **Email**
 
-💼 LinkedIn:
+Debojyotisaha26@gmail.com
+
+💼 **LinkedIn**
+
 https://www.linkedin.com/in/debojyoti-saha-968724238
+
+💻 **GitHub**
+
+https://github.com/debojyotisaha-dev
 
 ---
 
-### Building. Learning. Automating. Scaling. 🚀
+# 🚀 Motto
+
+> **Building Intelligent Engineering Solutions • Automating Software Delivery • Driving Cloud Innovation**
